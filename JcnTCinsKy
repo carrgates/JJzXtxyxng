@@ -1,0 +1,15 @@
+```python
+import random
+
+foods = ['pizza', 'burgers', 'sushi', 'tacos', 'pasta', 'ramen', 'steak', 'salad']
+random_food = random.choice(foods)
+
+print("Today's random food is: " + random_food)
+
+if random_food == 'pizza' or random_food == 'burgers' or random_food == 'tacos':
+    print("It's a cheat day!")
+elif random_food == 'salad':
+    print("Time to eat healthy!")
+else:
+    print("Let's enjoy a delicious meal!")
+```
